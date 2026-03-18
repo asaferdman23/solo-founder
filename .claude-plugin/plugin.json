@@ -1,0 +1,12 @@
+{
+  "name": "solo-founder",
+  "version": "1.0.0",
+  "description": "AI business co-founder for solo developers and small startup teams",
+  "author": {
+    "name": "Asaf Erdman",
+    "url": "https://github.com/asaferdman23"
+  },
+  "repository": "https://github.com/asaferdman23/solo-founder",
+  "license": "MIT",
+  "keywords": ["startup", "business", "roi", "gtm", "pitch", "solo-founder", "cofounder"]
+}
